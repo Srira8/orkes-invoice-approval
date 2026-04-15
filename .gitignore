@@ -1,0 +1,15 @@
+# Environment — contains real API keys, never commit
+.env
+
+# Python virtual environment
+venv/
+
+# Bytecode cache
+__pycache__/
+*.pyc
+
+# PDF invoices — sample files, not needed in repo
+*.pdf
+
+# VS Code
+.vscode/
